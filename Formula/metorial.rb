@@ -5,21 +5,21 @@
 class Metorial < Formula
   desc "Official CLI for Metorial integrations and MCP tools"
   homepage "https://metorial.com"
-  version "0.1.9"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/metorial/cli/releases/download/v0.1.9/metorial_0.1.9_darwin_amd64.tar.gz"
-      sha256 "8b7db753884aae39e595aa4d3c2853ad5d7284d66ef6094a17ee18f4d13f0b2e"
+      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial_0.2.0_darwin_amd64.tar.gz"
+      sha256 "7c7b06b4cb6bfc58d04beb4cd1401772cc95414ec683a70f9dfb7c601ed52ebd"
 
       define_method(:install) do
         bin.install "metorial"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/metorial/cli/releases/download/v0.1.9/metorial_0.1.9_darwin_arm64.tar.gz"
-      sha256 "68a762d2b127be162a3f2f52f4c8826fdfb25e9473c7e68b6166878ba5209ec2"
+      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b648281a899c69b97d3893db5565e91b425e902c08dc3acead7684e3d9f47cee"
 
       define_method(:install) do
         bin.install "metorial"
@@ -29,15 +29,15 @@ class Metorial < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metorial/cli/releases/download/v0.1.9/metorial_0.1.9_linux_amd64.tar.gz"
-      sha256 "dbe511b9a82490f12fcce029d30dc5774f2c3bb3528bc1776e8b1439a0f5eab3"
+      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial_0.2.0_linux_amd64.tar.gz"
+      sha256 "5ec42662b31b47122e1c65d81e91366ee8e43aba6dafc5b73779212e21323a10"
       define_method(:install) do
         bin.install "metorial"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metorial/cli/releases/download/v0.1.9/metorial_0.1.9_linux_arm64.tar.gz"
-      sha256 "70aff57a6a66d5069d844ef6f663229b403417f36d7924c8175601ae3578bda9"
+      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial_0.2.0_linux_arm64.tar.gz"
+      sha256 "e84251d6fec9f2ce6f3ea06ce785de3d971aa09bc0c4a2b2d7edf57df7064245"
       define_method(:install) do
         bin.install "metorial"
       end
