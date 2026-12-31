@@ -5,21 +5,21 @@
 class MetorialAdmin < Formula
   desc "Official admin CLI for the Metorial Magnetar API"
   homepage "https://metorial.com"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial-admin_0.2.0_darwin_amd64.tar.gz"
-      sha256 "1387cd397a842c733d75d70d82a898ca446c5581d3359e3a7baca327a585c42e"
+      url "https://github.com/metorial/cli/releases/download/v0.3.0/metorial-admin_0.3.0_darwin_amd64.tar.gz"
+      sha256 "348d0c15f8f00ca1fd87eb303a7766c58bbc92e5303781f14572e90327dc659c"
 
       define_method(:install) do
         bin.install "metorial-admin"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial-admin_0.2.0_darwin_arm64.tar.gz"
-      sha256 "a94d7f03e60cbbb8b802db8347879b14178a032bdee090bc3fd7931b18183e56"
+      url "https://github.com/metorial/cli/releases/download/v0.3.0/metorial-admin_0.3.0_darwin_arm64.tar.gz"
+      sha256 "043e4f243bf864f2d835881c30a823fdea16fa5ec60412fe5cf46e9edfbc2686"
 
       define_method(:install) do
         bin.install "metorial-admin"
@@ -29,15 +29,15 @@ class MetorialAdmin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial-admin_0.2.0_linux_amd64.tar.gz"
-      sha256 "932300491f83799d99d7e0326bcb8c9d9e59880cd5a6e391bb59fc3b92b43a73"
+      url "https://github.com/metorial/cli/releases/download/v0.3.0/metorial-admin_0.3.0_linux_amd64.tar.gz"
+      sha256 "81f19dfb4b149d36d9fa9d8c99d9a0440cfaa91be73a7c2247788a46f6f8409a"
       define_method(:install) do
         bin.install "metorial-admin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metorial/cli/releases/download/v0.2.0/metorial-admin_0.2.0_linux_arm64.tar.gz"
-      sha256 "c4f0f2be7e4b85015d6e1792174a038134d903d394d4338aa1262aecac8e2117"
+      url "https://github.com/metorial/cli/releases/download/v0.3.0/metorial-admin_0.3.0_linux_arm64.tar.gz"
+      sha256 "f80b3cfbd4b5b1296f1249c4a51e58b56b2c21be935b9d5c94233af3cb04879c"
       define_method(:install) do
         bin.install "metorial-admin"
       end
